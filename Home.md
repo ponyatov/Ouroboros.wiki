@@ -1,4 +1,4 @@
-### Ouroboros metacircular programming language implementation
+### [[Ouroboros]] metacircular programming language implementation
 
 (c) Dmitry Ponyatov <<dponyatov@gmail.com>> CC BY-NC-ND
 
@@ -13,3 +13,7 @@ wiki: https://github.com/ponyatov/Ouroboros/wiki
 * using Marvin Minsky's [[Frame]] model
 * with feel of [[FORTH]] and [[Smalltalk]] language
 * [[minimalistic fork]] of [[metaL]] system
+
+# Ouroboros is a mythical [[Python]] eating its tail.
+
+![](https://github.com/ponyatov/icons/blob/master/ouroboros.png?raw=true)
