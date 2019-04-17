@@ -1,0 +1,1 @@
+Ouroboros is a mythical [[Python]] eating its tail.
