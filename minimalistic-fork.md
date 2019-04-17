@@ -1,0 +1,1 @@
+[[Ouroboros]] is an antipode to the full-sized [[metaL]] system: it was separated as an independent project with a goal to make the most simple dynamic language engine without as many features as we can. It's a minimalistic [[metaL]] implementation.
