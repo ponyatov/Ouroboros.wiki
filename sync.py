@@ -3,7 +3,12 @@ OUR = '~/Ouroboros/wiki'
 
 import os,sys,re
 
+def sync(cmd):
+	print cmd, ; print os.system(cmd)
+
 for i in re.findall(r'[a-zA-Z0-9.]+', open(sys.argv[1]).read()):
-	CMD = 'rsync %s/%s %s/%s' % (PYC,i,OUR,i)
-	print CMD, ; print os.system(CMD)
+	A = '%s/%s' % (PYC,i)
+	B = '%s/%s' % (OUR,i)
+	sync('rsync -u %s %s' % (A,B))
+	sync('rsync -u %s %s' % (B,A))
 
