@@ -19,3 +19,6 @@ class Frame:
 ```
 
 Minsky’s frame model suggests the presence of *executable semantics*: some set of [[Active]] object classes can be executed in computing engine context. In result, we have the ability to do full-featured computing over graphs of interconnected frames, which has [[homoiconic]] nature and can represent both data and processing of this data in the same time.
+
+All other frame types must be inherited from the base [[Frame]] and share a lot of behaviors:
+* tree-like and short [[head]]er-only [[Dump]]
