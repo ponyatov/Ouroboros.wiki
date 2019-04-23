@@ -1,4 +1,4 @@
-Minsky's frame model was selected from longtime analysis of available approaches to knowledge representation and reasoning both for science and engineering knowledge (as a model domain), and software design (as a target code synthesis domain).
+[[Marvin Minsky]]'s frame model was selected from longtime analysis of available approaches to knowledge representation and reasoning both for science and engineering knowledge (as a model domain), and software design (as a target code synthesis domain).
 This object model lets to **mix** use of string-named **slots** and **ordered elements** in a single data entity, providing the best representation for [[knowledge representation]] and reasoning.
 
 [[Frame model|https://ponyatov.quora.com/metaL-homoiconic-metaprogramming-language-based-on-Minsky-Frames-model]]
